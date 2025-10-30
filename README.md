@@ -14,7 +14,7 @@ This project is a backend for an intelligent flashcard system that automatically
 ---
 
 ## Tech Stack
-- **Python 3.10+**
+- **Python 3.12+**
 - **Django 5+**
 - **Django REST Framework**
 - **NLTK** (for tokenization and keyword matching)

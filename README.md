@@ -25,5 +25,4 @@ This project is a backend for an intelligent flashcard system that automatically
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/smart-flashcards.git
-cd smart-flashcards
+git clone https://github.com/sandhyaa-github/smart-flashcards-backend.git
